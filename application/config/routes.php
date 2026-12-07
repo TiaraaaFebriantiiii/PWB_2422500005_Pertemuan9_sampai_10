@@ -37,3 +37,20 @@ $route['login'] = 'pelanggan_controller/login';
 $route['register'] = 'pelanggan_controller/register';
 $route['logout'] = 'pelanggan_controller/logout';
 $route['profil'] = 'pelanggan_controller/profil';
+
+$route['produk'] = 'Produk_controller/detail';
+$route['produk/(:num)'] = 'Produk_controller/detail/$1';
+
+$route['keranjang'] = 'keranjang_controller/index';
+$route['profil'] = 'pelanggan_controller/profil';
+
+$route['produk'] = 'Produk_controller/detail';
+$route['produk/(:num)'] = 'Produk_controller/detail/$1';
+
+$route['keranjang'] = 'keranjang_controller/index';
+$route['keranjang/tambah'] = 'keranjang_controller/tambah';
+$route['keranjang/ubah'] = 'keranjang_controller/ubah_keranjang';
+$route['keranjang/hapus'] = 'keranjang_controller/hapus_produk_keranjang';
+
+$route['pesanan'] = 'pesanan_controller/index';
+$route['pesanan/tambah'] = 'pesanan_controller/tambah_pesanan';
